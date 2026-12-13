@@ -3,3 +3,4 @@ snowflake-connector-python
 snowflake-snowpark-python!=1.48.1
 streamlit
 requests
+pandas
